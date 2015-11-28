@@ -1,5 +1,5 @@
 Casos de testes
-Caso 1: 
+# Caso 1: 
 ->	Itens necessários: 
 3 Computadores. 1 proxy, 1 servidor, 1 cliente.
 	Ordem dos eventos:
@@ -10,7 +10,7 @@ Caso 1:
 5.	Ligar servidor
 6.	Desligar proxy
 7.	Ligar Proxy
-Caso 2: 
+# Caso 2: 
 ->	Itens necessários: 
 4 Computadores. 1 proxy, 2 servidores com capacidade de 5 requisição, 3 clientes(no mesmo computador).
 	Ordem dos eventos:
@@ -22,7 +22,7 @@ Caso 2:
 6.	Parar servidor¹
 7.	Parar cliente³
 
-Caso 3: 
+# Caso 3: 
 ->	Itens necessários: 
 3 Computadores. 1 proxy, 1 servidor com serviço do detran A¹ e serviço Detran B², 2 clientes alternando requisições do serviço A e B.
 	Ordem dos eventos:
