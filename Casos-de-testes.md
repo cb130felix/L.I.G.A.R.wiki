@@ -1,7 +1,9 @@
 Casos de testes
 # Caso 1: 
 ->	Itens necessários: 
+
 3 Computadores. 1 proxy, 1 servidor, 1 cliente.
+
 	Ordem dos eventos:
 1.	Iniciar cliente
 2.	Iniciar proxy
