@@ -5,6 +5,7 @@ Casos de testes
 3 Computadores. 1 proxy, 1 servidor, 1 cliente.
 
 ->	Ordem dos eventos:
+
 1.	Iniciar cliente
 2.	Iniciar proxy
 3.	Iniciar servidor.
@@ -35,6 +36,7 @@ Itens necessários:
 3 Computadores. 1 proxy, 1 servidor com serviço do detran A¹ e serviço Detran B², 2 clientes alternando requisições do serviço A e B.
 
 ->	Ordem dos eventos:
+
 1.	Iniciar proxy
 2.	Iniciar servidor¹
 3.	Iniciar servidor ²
